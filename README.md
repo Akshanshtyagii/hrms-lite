@@ -115,6 +115,3 @@ See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for step-by-step instructions to:
 2. Deploy the backend to **Render** (with a Render PostgreSQL database)
 3. Deploy the frontend to **Vercel** (with `VITE_API_URL` pointing to your Render API)
 
-## License
-
-MIT
