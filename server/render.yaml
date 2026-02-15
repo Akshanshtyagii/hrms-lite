@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hrms-lite-api
+    env: node
+    buildCommand: npm install && npx prisma generate
+    startCommand: npx prisma db push && node src/index.js
+    envVars:
+      - key: NODE_VERSION
+        value: 18
+      - key: DATABASE_URL
+        sync: false

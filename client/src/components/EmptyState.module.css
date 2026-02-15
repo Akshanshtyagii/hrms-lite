@@ -1,0 +1,16 @@
+.wrap {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+
+.icon {
+  font-size: 2.5rem;
+  color: var(--border);
+  margin-bottom: 0.5rem;
+}
+
+.message {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+}

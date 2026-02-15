@@ -1,0 +1,17 @@
+# Optional: run PostgreSQL locally for development.
+# Usage: docker-compose up -d
+# Then set in .env: DATABASE_URL="postgresql://postgres:postgres@localhost:5432/hrms?schema=public"
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: hrms
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
