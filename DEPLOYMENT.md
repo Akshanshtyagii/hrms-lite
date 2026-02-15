@@ -17,29 +17,29 @@ Follow these steps in order.
 
 ### 1.2 Push from your machine
 
-In a terminal, from your project root (`HR Tool`):
+If you haven’t committed yet:
 
 ```powershell
 cd "c:\Users\Akshansh\OneDrive\Desktop\HR Tool"
-
-# Initialize Git (if not already)
 git init
-
-# Add all files
 git add .
-
-# First commit
 git commit -m "Initial commit: HRMS Lite full-stack app"
-
-# Add your GitHub repo as remote (replace YOUR_USERNAME and YOUR_REPO with your actual repo)
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-
-# Push (main branch)
 git branch -M main
+```
+
+Then connect GitHub and push (replace **YOUR_USERNAME** and **YOUR_REPO** with your GitHub username and repo name):
+
+```powershell
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` and `YOUR_REPO` with your GitHub username and repository name (e.g. `https://github.com/akshansh/hrms-lite.git`).
+Example: if your repo is `https://github.com/akshansh/hrms-lite`, use:
+
+```powershell
+git remote add origin https://github.com/akshansh/hrms-lite.git
+git push -u origin main
+```
 
 ---
 
